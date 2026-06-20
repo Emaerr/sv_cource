@@ -1,0 +1,13 @@
+|seq_logic
+clk => y~reg0.CLK
+clk => d_r.CLK
+clk => c_r.CLK
+clk => b_r.CLK
+clk => a_r.CLK
+a => a_r.DATAIN
+b => b_r.DATAIN
+c => c_r.DATAIN
+d => d_r.DATAIN
+y <= y~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+

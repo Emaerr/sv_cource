@@ -1,0 +1,39 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\lonse\vsc\vpk18\practice\run
+vregister
+Z1 Mx1 6 sv_std 3 std
+Z2 DXx6 sv_std 3 std 0 22 WnQ=;W1X^o9K1PIQTgInR3
+IbTen5A7@DkP044lc;QUQm1
+V?PMKzjg_PmWF]SZkR2JFA1
+S1
+w1778859968
+8../register.sv
+F../register.sv
+L0 1
+Z3 OV;L;6.5b;42
+r1
+31
+o-O0
+!s100 fR244AklF_m:SDFgfd;]41
+!s85 0
+!s101 -O0
+vtb_register
+R1
+R2
+!s100 UC@TEDoBU0CV_l;Z?Xkzz1
+IjX[f@X0IGMW`c[1doDSdf2
+V`h61_b9A<neFLUJW17bNl3
+S1
+w1778860541
+8../tb_register.sv
+F../tb_register.sv
+L0 4
+R3
+r1
+!s85 0
+31
+!s101 -O0
+o-O0

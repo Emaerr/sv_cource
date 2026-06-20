@@ -1,0 +1,41 @@
+m255
+K3
+13
+cModel Technology
+dC:\Users\lonse\vsc\vpk18\IZ\run
+vseq_logic
+Z0 Mx1 6 sv_std 3 std
+Z1 DXx6 sv_std 3 std 0 22 WnQ=;W1X^o9K1PIQTgInR3
+I>WBHMn>BOd?bTA9n[9jBW3
+Vln@KO1jTZnmO7AZBk@@o^3
+S1
+Z2 dC:\Users\lonse\vsc\vpk18\IZ\part1\run
+w1781872389
+8../seq_logic.sv
+F../seq_logic.sv
+L0 1
+Z3 OV;L;6.5b;42
+r1
+31
+Z4 o-sv -work work -O0
+!s100 82ZDVRlbf8U[Wb]Afl5Z40
+!s85 0
+!s101 -O0
+vtb_seq_logic
+Z5 Mx1 6 sv_std 3 std
+R1
+!s100 3R@l`2^d0Hekz[RBRfR2D3
+I@jKZOiBlQ]c@Z=mYN=n4c1
+V?8YZi99k45=z6JFMNem:S3
+S1
+R2
+w1781876099
+8../tb_seq_logic.sv
+F../tb_seq_logic.sv
+L0 1
+R3
+r1
+!s85 0
+31
+!s101 -O0
+R4

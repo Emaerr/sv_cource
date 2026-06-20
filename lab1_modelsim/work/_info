@@ -1,0 +1,43 @@
+m255
+K3
+13
+cModel Technology
+dC:\altera\91sp2\modelsim_ase\examples
+vregister
+Z0 Mx1 6 sv_std 3 std
+Z1 DXx6 sv_std 3 std 0 22 WnQ=;W1X^o9K1PIQTgInR3
+I9X:GlYI1D61_1lXNhi[=n1
+V?PMKzjg_PmWF]SZkR2JFA1
+S1
+Z2 dC:\Users\lonse\vsc\vpk18\lab1_modelsim
+w1778859706
+8C:/Users/lonse/vsc/vpk18/practice/register.sv
+FC:/Users/lonse/vsc/vpk18/practice/register.sv
+L0 1
+Z3 OV;L;6.5b;42
+r1
+31
+Z4 !s102 -nocovercells
+Z5 o-work work -sv -nocovercells -O0
+!s100 2]n=ML:2l;=O>z35z2MIV0
+!s85 0
+!s101 -O0
+vtb_register
+Z6 Mx1 6 sv_std 3 std
+R1
+!s100 [M@?3anY>4>jCW_d39O7C1
+IBfGV6;K9O=i16[Vm>K9RT3
+V`h61_b9A<neFLUJW17bNl3
+S1
+R2
+w1778859887
+8C:/Users/lonse/vsc/vpk18/practice/tb_register.sv
+FC:/Users/lonse/vsc/vpk18/practice/tb_register.sv
+L0 4
+R3
+r1
+!s85 0
+31
+!s101 -O0
+R4
+R5

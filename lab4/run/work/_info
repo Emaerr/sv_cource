@@ -1,0 +1,90 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\lonse\vsc\vpk18\lab4\run
+vled_controller
+Z1 Mx1 6 sv_std 3 std
+Z2 DXx6 sv_std 3 std 0 22 WnQ=;W1X^o9K1PIQTgInR3
+I4_2h4`22Xi2ao54Q1Wz`G2
+Vc9if6E]eEHTaiNOfIi=B23
+S1
+w1780151507
+8../led_controller.sv
+F../led_controller.sv
+L0 3
+Z3 OV;L;6.5b;42
+r1
+31
+Z4 o-sv -O0
+!s100 PNE4n`1bMU[?Mo_c1Zind0
+!s85 0
+!s101 -O0
+vmy_pll
+R1
+R2
+IDiE=OMM;?FT74P`Z<]?aK2
+VLm;>8XDf^_OFR2>]Im5Hl3
+S1
+w1780148848
+8../my_pll.sv
+F../my_pll.sv
+L0 2
+R3
+r1
+31
+R4
+!s100 o9bU]WhiJzNi8=HY@I<5`1
+!s85 0
+!s101 -O0
+vtiming_circuit
+R1
+R2
+IE::Vh0dBUhTeHd;60Y;GP1
+VOYa@POEH6fmSVA:LJmSaz0
+S1
+w1780147169
+8../timing_circuit.sv
+F../timing_circuit.sv
+L0 1
+R3
+r1
+31
+R4
+!s100 c73AcoU_Uz5IVOhMbUdVA1
+!s85 0
+!s101 -O0
+vtop
+R1
+R2
+I<3;W@omOzHOhNgzl32T9z3
+Vf4LgU]bL>z`6:]khJL>?N2
+S1
+w1780151637
+8../top.sv
+F../top.sv
+L0 3
+R3
+r1
+31
+R4
+!s100 BNRmH9n@g`AmKBcX_T=SP2
+!s85 0
+!s101 -O0
+vtop_tb
+R1
+R2
+!s100 ?kzAi]5SL=V6K`fWR>fS<0
+Ic4ART]d4Yd5@Vm3PznWb=0
+V2j:d<F0kFEBAo6A<27RDn0
+S1
+w1780595274
+8../top_tb.sv
+F../top_tb.sv
+L0 3
+R3
+r1
+!s85 0
+31
+!s101 -O0
+R4

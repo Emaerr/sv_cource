@@ -1,0 +1,90 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\lonse\vsc\vpk18\lab2\run
+vedge_detector
+Z1 Mx1 6 sv_std 3 std
+Z2 DXx6 sv_std 3 std 0 22 WnQ=;W1X^o9K1PIQTgInR3
+InTG;SF5PA0a<K_bA4TU?l1
+V`2eoR>H>5<nn7DUT?XLaj0
+S1
+w1779123274
+8../edge_detector.sv
+F../edge_detector.sv
+L0 1
+Z3 OV;L;6.5b;42
+r1
+31
+Z4 o-sv -O0
+!s100 3>;No>Mcg46:d[W_lU7ef2
+!s85 0
+!s101 -O0
+vshift_register
+R1
+R2
+IUjPL7F=?0c=HP`?gVi_Ka1
+V]^mZZ5Pze72lzhPVE_aDY0
+S1
+w1779123303
+8../shift_register.sv
+F../shift_register.sv
+L0 1
+R3
+r1
+31
+R4
+!s100 @;YnTGIT`QLh6[SENN2IU3
+!s85 0
+!s101 -O0
+vspi_counter
+R1
+R2
+IZMl]Sc2JeNmaIcBJ`Nl1b1
+VI@:V3Q9zK^B3Ofijmod542
+S1
+w1779123307
+8../spi_counter.sv
+F../spi_counter.sv
+L0 1
+R3
+r1
+31
+R4
+!s100 ^XUeF3G[4<3XkfkEA:MQ42
+!s85 0
+!s101 -O0
+vspi_receiver
+R1
+R2
+Ihh>dhNEU<b:7;1DaQe5fm3
+V_:_jDLjRcL<j^2AU>hElJ1
+S1
+w1779541803
+8../spi_receiver.sv
+F../spi_receiver.sv
+L0 3
+R3
+r1
+31
+R4
+!s100 X^5S^nGFkU@ofef[fc@Ma2
+!s85 0
+!s101 -O0
+vtb_spi_receiver
+R1
+R2
+!s100 3Lb;0gJg@dPMJ272PFW];1
+IY:D_1zI2UmB?7AU7Pc[bR3
+V6B7oSgajY4d>TcYeYdK202
+S1
+w1779541541
+8../tb_spi_receiver.sv
+F../tb_spi_receiver.sv
+L0 3
+R3
+r1
+!s85 0
+31
+!s101 -O0
+R4

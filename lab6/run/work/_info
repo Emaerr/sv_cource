@@ -1,0 +1,107 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\lonse\vsc\vpk18\lab6\run
+vclip
+Z1 Mx1 6 sv_std 3 std
+Z2 DXx6 sv_std 3 std 0 22 WnQ=;W1X^o9K1PIQTgInR3
+!s100 E@M]8Df98oDL;8o5=CT_`1
+IXMAD;_B9hV9d=Cfdf?e?O3
+VYhURGb>Q=P_]@Ob>BQV8c2
+S1
+w1781354318
+8../clip.sv
+F../clip.sv
+L0 3
+Z3 OV;L;6.5b;42
+r1
+!s85 0
+31
+!s101 -O0
+o-O0
+vpipeline_formula
+R1
+R2
+!s100 Zj=O[8koJFh<gU9Q@XJW>0
+IS9?M:XcB]XL5e`P1XfCL:3
+VZ503AaSf0BP<Bc7>aL?GU3
+S1
+w1781354326
+8../pipeline_formula.sv
+F../pipeline_formula.sv
+L0 3
+R3
+r1
+!s85 0
+31
+!s101 -O0
+o-O0
+vround
+R1
+R2
+!s100 3D]Nj<NJ4hJ47fHE_M6GC0
+II@?NBIfETDc1oZh6d@8AN3
+VV`C?KTO0AIlz<7NZjd3ng1
+S1
+w1781354322
+8../round.sv
+F../round.sv
+L0 3
+R3
+r1
+!s85 0
+31
+!s101 -O0
+o-O0
+vtb_pipeline
+R1
+R2
+!s100 P`b8bVT[m?7Y0@zS41go50
+IQoAYzG2=`a4FU?SU1[WXa0
+VT^GnE_>o3U;N`O>N6bWme2
+S1
+w1781354455
+Z4 8../tb_pipeline.sv
+Z5 F../tb_pipeline.sv
+L0 3
+R3
+r1
+!s85 0
+31
+!s101 -O0
+o-O0
+vtb_pipeline_formula
+R1
+R2
+IX]:Y=Ci10IF9gbOPE]Wel1
+VLcaLdlToHUGoVhKTGnS6i2
+S1
+w1781354048
+R4
+R5
+L0 3
+R3
+r1
+31
+o-O0
+!s100 VgIc0:`CXEhOL@dBhi9Ed3
+!s85 0
+!s101 -O0
+vtb_pipeline_formula_conveyor
+R1
+R2
+IjP^X>iV]4RgnfgbW:KZ?e3
+V6f?FOWX>z3W2UWDUU]m@:1
+S1
+w1780756751
+R4
+R5
+L0 4
+R3
+r1
+31
+o-O0
+!s100 ;KnolC<42GQ>l1SUj3V1;0
+!s85 0
+!s101 -O0

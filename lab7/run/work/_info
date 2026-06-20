@@ -1,0 +1,107 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\lonse\vsc\vpk18\lab7\run
+vdp_ram
+Z1 Mx1 6 sv_std 3 std
+Z2 DXx6 sv_std 3 std 0 22 WnQ=;W1X^o9K1PIQTgInR3
+I8kgakDgTFiL>1=TZ?=^8G0
+VZYDGBdY;1a2EN;lS1HW8<2
+S1
+w1781355706
+8../dp_ram.sv
+F../dp_ram.sv
+L0 2
+Z3 OV;L;6.5b;42
+r1
+31
+Z4 o-sv -O0
+!s100 UCHnM>GAoF]ozg7EPzI>o0
+!s85 0
+!s101 -O0
+vold_data_rom
+R1
+R2
+I7:ZAB@e:H:7`d`LJZW19c2
+Valbe8<P^l:<em2MFIAE2a1
+S1
+w1781356569
+8../old_data_rom.sv
+F../old_data_rom.sv
+L0 4
+R3
+r1
+31
+R4
+!s100 Q<a<XXHBRHVFnHa6LTC2a3
+!s85 0
+!s101 -O0
+vram_old_data
+R1
+R2
+Icl0ST=M@GD`MEDYmNaZJl1
+VL5XmC>S^DHiKPjIC5QS2T3
+S1
+w1780744866
+8../ram_old_data.sv
+F../ram_old_data.sv
+L0 3
+R3
+r1
+31
+R4
+!s100 2nzW;N?F3JBWQ;YZLNmfO3
+!s85 0
+!s101 -O0
+vtb_dp_ram
+R1
+R2
+I6Kfl4TBfc@g_0`nf9kbDE1
+Vga;=NNPVcBB[RV]CCRHT13
+S1
+w1781356156
+8../tb_dp_ram.sv
+F../tb_dp_ram.sv
+L0 3
+R3
+r1
+31
+R4
+!s100 hJ1GVm74f6Dmo^6mV[ZMJ0
+!s85 0
+!s101 -O0
+vtb_old_data_rom
+R1
+R2
+!s100 HA0k0425_iVEh<<2]GN361
+IK4lhY9ahom]`fg8lh7eMd3
+VQ=Y87Oi`?RmIeSgT4Sm9F3
+S1
+w1781356683
+8../tb_old_data_rom.sv
+F../tb_old_data_rom.sv
+L0 3
+R3
+r1
+!s85 0
+31
+!s101 -O0
+R4
+vtb_ram_old_data
+R1
+R2
+I;U?KSZTK2d_5<f>dLXT610
+VXSogSYFO^[^zcmiKF;oTe3
+S1
+w1780744874
+8../tb_ram_old_data.sv
+F../tb_ram_old_data.sv
+L0 3
+R3
+r1
+31
+R4
+!s100 3>9Ad`mFz<2l<Dh3=N?]I3
+!s85 0
+!s101 -O0
